@@ -1,0 +1,11 @@
+- Debugging flow: confirm impact -> reproduce -> isolate -> instrument -> fix -> verify -> document
+- Request path quick map: client -> router -> middleware -> controller -> service -> model -> DB/cache -> response
+- Performance flow: measure -> identify top bottleneck -> reduce work -> cache -> re-measure
+- Query flow: slow log -> explain -> index or rewrite -> re-check plan
+- Cache flow: cache smallest safe unit -> TTL -> invalidation path -> observe hit rate
+- Queue flow: check backlog -> worker health -> retry/failures -> tune concurrency
+- System design thinking flow: clarify requirements -> constraints -> data model -> read/write paths -> scale plan -> failure plan -> trade-offs
+- Security reminders: least privilege, policy checks, input validation, output filtering, secrets hygiene
+- Auth reminders: guard choice, session vs token, revoke path, audit sensitive actions
+- Leadership one-liners: state assumptions, pick reversible steps, communicate impact, own the outcome
+- Incident one-liner: stabilize first, then diagnose, then fix, then prevent
